@@ -12,3 +12,207 @@ body {
   color: #212121;
   line-height: 1.5;
 }
+
+/* ========= TASK 1 ======== */
+
+.category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 420px;
+  padding-left: 0;
+  margin: 0;
+}
+
+.category-card {
+  list-style: none;
+  background: #f4f2ff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.category-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0 0 20px;
+  color: #2d2b38;
+}
+
+.category-items {
+  padding-left: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.category-item {
+  list-style: none;
+  padding: 10px 14px;
+  border: 1.5px solid #b9b6d6;
+  border-radius: 6px;
+  background-color: #fff;
+  font-size: 15px;
+  color: #2c2c2c;
+}
+
+/* ========= TASK 2 ======== */
+.gallery-list {
+  list-style: none;
+  padding: 0;
+  margin: 40px auto;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  justify-items: center;
+}
+
+.gallery-list li {
+  width: 100%;
+}
+
+.gallery-list img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ========= TASK 3 ======== */
+.task3-container {
+  background: #ffffff;
+  padding: 40px 60px;
+  width: 700px;
+  margin: 40px auto;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.name-input {
+  width: 100%;
+  max-width: 680px;
+  padding: 16px 20px;
+  font-size: 24px;
+  border: 2px solid #c8c8d0;
+  border-radius: 10px;
+  outline: none;
+  margin-bottom: 40px;
+  color: #2e2f42;
+}
+
+.name-input:focus {
+  border-color: #6a6af6;
+}
+
+.greeting-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #2e2f42;
+  margin: 0;
+}
+
+.name-output {
+  color: #2e2f42;
+}
+
+/* ========= TASK 4 ======== */
+.login-form {
+  background: #ffffff;
+  width: 700px;
+  margin: 60px auto;
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.login-label {
+  font-size: 26px;
+  font-weight: 500;
+  color: #2e2f42;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-input {
+  width: 100%;
+  padding: 16px 20px;
+  font-size: 22px;
+  border: 2px solid #bfc1cc;
+  border-radius: 10px;
+  outline: none;
+  color: #2e2f42;
+}
+
+.login-input:focus {
+  border-color: #6a6af6;
+}
+
+.login-btn {
+  padding: 14px 32px;
+  font-size: 24px;
+  font-weight: 600;
+  background: #3b63ff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  width: fit-content;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.login-btn:hover {
+  background: #2446d8;
+}
+
+.login-btn:active {
+  background: #1a35a8;
+}
+
+/* ========= TASK 5 ======== */
+.widget {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 60px;
+  background: white;
+  border-radius: 20px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.widget p {
+  font-size: 28px;
+  color: #2e2f42;
+  margin-bottom: 40px;
+}
+
+.color {
+  font-weight: 600;
+}
+
+.change-color {
+  padding: 16px 40px;
+  background: #3b63ff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.change-color:hover {
+  background: #2446d8;
+}
+
+.change-color:active {
+  background: #1a35a8;
+}
